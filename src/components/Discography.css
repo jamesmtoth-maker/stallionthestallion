@@ -1,0 +1,23 @@
+.discography {
+  list-style: none;
+  padding: 0;
+}
+
+.discography li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  background: #1a1a1a;
+  border-radius: 6px;
+  border-left: 4px solid #ff4500;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.discography .year {
+  color: #ffd700;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
